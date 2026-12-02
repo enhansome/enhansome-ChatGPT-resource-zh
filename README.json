@@ -15,11 +15,11 @@
             "id": 574523116,
             "language": "MDX",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T03:15:19Z",
+            "last_commit": "2026-12-02T08:22:38Z",
             "open_issues": 103,
             "owner": "f",
             "repo": "prompts.chat",
-            "stars": 178975,
+            "stars": 179104,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -67,7 +67,7 @@
                 "open_issues": 37,
                 "owner": "acheong08",
                 "repo": "EdgeGPT",
-                "stars": 7825,
+                "stars": 7822,
                 "topics": [
                   "bing-ai",
                   "binggpt",
@@ -135,7 +135,7 @@
                 "open_issues": 5,
                 "owner": "databrickslabs",
                 "repo": "dolly",
-                "stars": 10803,
+                "stars": 10804,
                 "topics": [
                   "chatbot",
                   "databricks",
@@ -166,7 +166,7 @@
             "open_issues": 608,
             "owner": "zai-org",
             "repo": "ChatGLM-6B",
-            "stars": 40826,
+            "stars": 40823,
             "topics": []
           },
           "first_seen": "2026-08-28T23:59:45.273Z"
@@ -193,7 +193,7 @@
             "open_issues": 11,
             "owner": "acheong08",
             "repo": "ChatGPT",
-            "stars": 28026,
+            "stars": 28030,
             "topics": [
               "chatgpt",
               "cli",
@@ -222,7 +222,7 @@
             "open_issues": 15,
             "owner": "transitive-bullshit",
             "repo": "agentic",
-            "stars": 18075,
+            "stars": 18076,
             "topics": [
               "agents",
               "ai",
@@ -428,7 +428,7 @@
             "open_issues": 966,
             "owner": "lencx",
             "repo": "ChatGPT",
-            "stars": 54689,
+            "stars": 54695,
             "topics": [
               "ai",
               "app",
@@ -465,7 +465,7 @@
             "open_issues": 54,
             "owner": "fuergaosi233",
             "repo": "wechat-chatgpt",
-            "stars": 13224,
+            "stars": 13223,
             "topics": []
           },
           "first_seen": "2026-08-28T23:59:45.273Z"
@@ -486,7 +486,7 @@
             "open_issues": 93,
             "owner": "vincelwt",
             "repo": "chatgpt-mac",
-            "stars": 6229,
+            "stars": 6228,
             "topics": [
               "chatgpt",
               "gpt-3",
@@ -514,7 +514,7 @@
             "open_issues": 52,
             "owner": "mpociot",
             "repo": "chatgpt-vscode",
-            "stars": 4908,
+            "stars": 4907,
             "topics": []
           },
           "first_seen": "2026-08-28T23:59:45.273Z"
@@ -535,7 +535,7 @@
             "open_issues": 105,
             "owner": "AutumnWhj",
             "repo": "ChatGPT-wechat-bot",
-            "stars": 4711,
+            "stars": 4710,
             "topics": []
           },
           "first_seen": "2026-08-28T23:59:45.273Z"
@@ -808,7 +808,7 @@
             "open_issues": 0,
             "owner": "shobrook",
             "repo": "adrenaline",
-            "stars": 3729,
+            "stars": 3730,
             "topics": [
               "ai",
               "chatbot",
@@ -1013,10 +1013,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2025-10-15T20:35:53Z",
-                "open_issues": 167,
+                "open_issues": 166,
                 "owner": "humanloop",
                 "repo": "awesome-chatgpt",
-                "stars": 8202,
+                "stars": 8203,
                 "topics": [
                   "chatgpt",
                   "gpt-3",
@@ -1042,7 +1042,7 @@
                 "open_issues": 6,
                 "owner": "dalinvip",
                 "repo": "Awesome-ChatGPT",
-                "stars": 4211,
+                "stars": 4212,
                 "topics": [
                   "ai",
                   "awesome",
@@ -1067,7 +1067,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:43:01.366Z",
+    "last_updated": "2026-12-02T13:03:16.457Z",
     "original_repository_info": {
       "archived": false,
       "description": "精选 OpenAI 的 [ChatGPT](https://chat.openai.com) 资源清单, 跟随最新资源并添加中文相关Work",
